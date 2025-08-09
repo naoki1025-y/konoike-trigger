@@ -1,0 +1,7 @@
+services:
+  - type: cron
+    name: konoike-trigger
+    env: python
+    schedule: "30 7 * * *"     # 07:30 UTC = 16:30 JST
+    buildCommand: ""
+    startCommand: "python send_trigger.py"
